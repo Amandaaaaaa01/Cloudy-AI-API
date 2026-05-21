@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "name": "Product A",
+        "description": "A high-quality product that meets all your needs.",
+        "price": 19.99,
+        "image": "https://via.placeholder.com/150"
+    },
+    {
+        "id": 2,
+        "name": "Product B",
+        "description": "An excellent choice for those looking for value",
+        "price": 29.99,
+        "image": "https://via.placeholder.com/150"
+    },
+    {
+        "id": 3,
+        "name": "Product C",
+        "description": "A premium product for discerning customers.",
+        "price": 39.99,
+        "image": "https://via.placeholder.com/150"
+    }
+]
+    
